@@ -3,21 +3,13 @@
   "accounts": {
     "1": {
       "status": "ok",
-      "checked_at": "2026-12-03T08:15:24+08:00",
+      "checked_at": "2026-12-04T08:15:23+08:00",
       "bookings": []
     },
     "2": {
       "status": "ok",
-      "checked_at": "2026-12-03T08:15:28+08:00",
+      "checked_at": "2026-12-04T08:15:26+08:00",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "14:30",
-          "end": "15:30",
-          "venue": "Block X Sports Centre BMT13 - Badminton Court No.13",
-          "center": "Block X Sports Centre",
-          "facility": "Badminton Court No.13"
-        },
         {
           "date": "2026-12-04",
           "start": "10:30",
@@ -25,22 +17,6 @@
           "venue": "Block X Sports Centre BMT16 - Badminton Court No.16",
           "center": "Block X Sports Centre",
           "facility": "Badminton Court No.16"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "14:30",
-          "end": "15:30",
-          "venue": "Block X - X123 Fitness Room XFIT (X123) - X123 Fitness Room",
-          "center": "Block X - X123 Fitness Room",
-          "facility": "X123 Fitness Room"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "15:30",
-          "end": "16:30",
-          "venue": "Block X - X123 Fitness Room XFIT (X123) - X123 Fitness Room",
-          "center": "Block X - X123 Fitness Room",
-          "facility": "X123 Fitness Room"
         },
         {
           "date": "2026-12-08",
@@ -57,6 +33,14 @@
           "venue": "Block X Sports Centre BMT14 - Badminton Court No.14",
           "center": "Block X Sports Centre",
           "facility": "Badminton Court No.14"
+        },
+        {
+          "date": "2026-12-10",
+          "start": "15:30",
+          "end": "16:30",
+          "venue": "Block X Sports Centre BMT16 - Badminton Court No.16",
+          "center": "Block X Sports Centre",
+          "facility": "Badminton Court No.16"
         }
       ]
     }
