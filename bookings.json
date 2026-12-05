@@ -3,21 +3,13 @@
   "accounts": {
     "1": {
       "status": "ok",
-      "checked_at": "2026-12-04T08:15:23+08:00",
+      "checked_at": "2026-12-05T08:15:23+08:00",
       "bookings": []
     },
     "2": {
       "status": "ok",
-      "checked_at": "2026-12-04T08:15:26+08:00",
+      "checked_at": "2026-12-05T08:15:25+08:00",
       "bookings": [
-        {
-          "date": "2026-12-04",
-          "start": "10:30",
-          "end": "11:30",
-          "venue": "Block X Sports Centre BMT16 - Badminton Court No.16",
-          "center": "Block X Sports Centre",
-          "facility": "Badminton Court No.16"
-        },
         {
           "date": "2026-12-08",
           "start": "15:30",
