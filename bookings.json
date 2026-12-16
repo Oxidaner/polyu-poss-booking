@@ -3,12 +3,12 @@
   "accounts": {
     "1": {
       "status": "ok",
-      "checked_at": "2026-12-15T08:15:25+08:00",
+      "checked_at": "2026-12-16T08:15:35+08:00",
       "bookings": []
     },
     "2": {
       "status": "ok",
-      "checked_at": "2026-12-15T08:15:29+08:00",
+      "checked_at": "2026-12-16T08:15:39+08:00",
       "bookings": [
         {
           "date": "2026-12-16",
@@ -49,6 +49,14 @@
           "venue": "Block X Sports Centre BMT15 - Badminton Court No.15",
           "center": "Block X Sports Centre",
           "facility": "Badminton Court No.15"
+        },
+        {
+          "date": "2026-12-22",
+          "start": "16:30",
+          "end": "17:30",
+          "venue": "Shaw Sports Complex - Sports Practice Hall BMT08 - Badminton Court No. 8",
+          "center": "Shaw Sports Complex - Sports Practice Hall",
+          "facility": "Badminton Court No. 8"
         }
       ]
     }
