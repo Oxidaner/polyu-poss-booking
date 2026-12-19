@@ -3,21 +3,13 @@
   "accounts": {
     "1": {
       "status": "ok",
-      "checked_at": "2026-12-18T08:15:31+08:00",
+      "checked_at": "2026-12-19T08:15:32+08:00",
       "bookings": []
     },
     "2": {
       "status": "ok",
-      "checked_at": "2026-12-18T08:15:34+08:00",
+      "checked_at": "2026-12-19T08:15:36+08:00",
       "bookings": [
-        {
-          "date": "2026-12-18",
-          "start": "17:30",
-          "end": "18:30",
-          "venue": "Block X Sports Centre BMT16 - Badminton Court No.16",
-          "center": "Block X Sports Centre",
-          "facility": "Badminton Court No.16"
-        },
         {
           "date": "2026-12-19",
           "start": "15:30",
@@ -27,12 +19,28 @@
           "facility": "X123 Fitness Room"
         },
         {
+          "date": "2026-12-20",
+          "start": "17:30",
+          "end": "18:30",
+          "venue": "Shaw Sports Complex SFIT - Fitness Room",
+          "center": "Shaw Sports Complex",
+          "facility": "Fitness Room"
+        },
+        {
           "date": "2026-12-21",
           "start": "19:30",
           "end": "20:30",
           "venue": "Block X Sports Centre BMT15 - Badminton Court No.15",
           "center": "Block X Sports Centre",
           "facility": "Badminton Court No.15"
+        },
+        {
+          "date": "2026-12-23",
+          "start": "18:30",
+          "end": "19:30",
+          "venue": "Shaw Sports Complex - Sports Practice Hall BMT07 - Badminton Court No. 7",
+          "center": "Shaw Sports Complex - Sports Practice Hall",
+          "facility": "Badminton Court No. 7"
         },
         {
           "date": "2026-12-24",
