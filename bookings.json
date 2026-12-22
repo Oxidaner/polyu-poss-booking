@@ -3,21 +3,13 @@
   "accounts": {
     "1": {
       "status": "ok",
-      "checked_at": "2026-12-21T08:15:26+08:00",
+      "checked_at": "2026-12-22T08:15:28+08:00",
       "bookings": []
     },
     "2": {
       "status": "ok",
-      "checked_at": "2026-12-21T08:15:30+08:00",
+      "checked_at": "2026-12-22T08:15:33+08:00",
       "bookings": [
-        {
-          "date": "2026-12-21",
-          "start": "19:30",
-          "end": "20:30",
-          "venue": "Block X Sports Centre BMT15 - Badminton Court No.15",
-          "center": "Block X Sports Centre",
-          "facility": "Badminton Court No.15"
-        },
         {
           "date": "2026-12-23",
           "start": "18:30",
@@ -41,6 +33,14 @@
           "venue": "Shaw Sports Complex BMT04 - Badminton Court No. 4",
           "center": "Shaw Sports Complex",
           "facility": "Badminton Court No. 4"
+        },
+        {
+          "date": "2026-12-28",
+          "start": "16:30",
+          "end": "17:30",
+          "venue": "Kwong On Jubilee Sports Centre BMT09 - Badminton Court No. 9",
+          "center": "Kwong On Jubilee Sports Centre",
+          "facility": "Badminton Court No. 9"
         }
       ]
     }
