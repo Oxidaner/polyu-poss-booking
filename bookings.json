@@ -3,12 +3,12 @@
   "accounts": {
     "1": {
       "status": "ok",
-      "checked_at": "2026-12-26T08:15:37+08:00",
+      "checked_at": "2026-12-27T08:15:41+08:00",
       "bookings": []
     },
     "2": {
       "status": "ok",
-      "checked_at": "2026-12-26T08:15:41+08:00",
+      "checked_at": "2026-12-27T08:15:45+08:00",
       "bookings": [
         {
           "date": "2026-12-28",
@@ -41,6 +41,14 @@
           "venue": "Kwong On Jubilee Sports Centre BMT11 - Badminton Court No. 11",
           "center": "Kwong On Jubilee Sports Centre",
           "facility": "Badminton Court No. 11"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "19:30",
+          "end": "20:30",
+          "venue": "Kwong On Jubilee Sports Centre BMT10 - Badminton Court No. 10",
+          "center": "Kwong On Jubilee Sports Centre",
+          "facility": "Badminton Court No. 10"
         }
       ]
     }
