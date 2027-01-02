@@ -3,12 +3,12 @@
   "accounts": {
     "1": {
       "status": "ok",
-      "checked_at": "2027-01-01T08:15:27+08:00",
+      "checked_at": "2027-01-02T08:15:24+08:00",
       "bookings": []
     },
     "2": {
       "status": "ok",
-      "checked_at": "2027-01-01T08:15:31+08:00",
+      "checked_at": "2027-01-02T08:15:28+08:00",
       "bookings": [
         {
           "date": "2027-01-02",
@@ -20,19 +20,11 @@
         },
         {
           "date": "2027-01-03",
-          "start": "19:30",
-          "end": "20:30",
+          "start": "18:30",
+          "end": "19:30",
           "venue": "Kwong On Jubilee Sports Centre BMT10 - Badminton Court No. 10",
           "center": "Kwong On Jubilee Sports Centre",
           "facility": "Badminton Court No. 10"
-        },
-        {
-          "date": "2027-01-03",
-          "start": "19:30",
-          "end": "20:30",
-          "venue": "Kwong On Jubilee Sports Centre BMT11 - Badminton Court No. 11",
-          "center": "Kwong On Jubilee Sports Centre",
-          "facility": "Badminton Court No. 11"
         },
         {
           "date": "2027-01-04",
@@ -43,28 +35,12 @@
           "facility": "Badminton Court No. 9"
         },
         {
-          "date": "2027-01-05",
-          "start": "17:30",
-          "end": "18:30",
-          "venue": "Shaw Sports Complex BMT05 - Badminton Court No. 5",
-          "center": "Shaw Sports Complex",
-          "facility": "Badminton Court No. 5"
-        },
-        {
-          "date": "2027-01-06",
+          "date": "2027-01-08",
           "start": "19:30",
           "end": "20:30",
           "venue": "Shaw Sports Complex BMT04 - Badminton Court No. 4",
           "center": "Shaw Sports Complex",
           "facility": "Badminton Court No. 4"
-        },
-        {
-          "date": "2027-01-07",
-          "start": "10:30",
-          "end": "11:30",
-          "venue": "Kwong On Jubilee Sports Centre BMT10 - Badminton Court No. 10",
-          "center": "Kwong On Jubilee Sports Centre",
-          "facility": "Badminton Court No. 10"
         }
       ]
     }
